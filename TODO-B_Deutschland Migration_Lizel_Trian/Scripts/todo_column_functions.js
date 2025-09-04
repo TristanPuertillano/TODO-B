@@ -1,0 +1,1 @@
+=WENN('TODOS_Lizels Heiratsvisum'!B6="fertig";"Fertig";HYPERLINK("https://docs.google.com/spreadsheets/d/1BUxuYAynwQpNpF4oBrGDkcOD2I67r42Oad5Swxq2E2E/edit?gid=1211666359#gid=1211666359";"Zur Tabelle"))
